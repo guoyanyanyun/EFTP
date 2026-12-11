@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <strong>Renhuan Ji, Shaohua Cui, Yuxiang Liao, Feng Rui, Baozhen Yao, Junjie Zhang</strong>
+  <strong>Renhuan Ji, Shaohua Cui, Yuxiang Liao, Baozhen Yao, Junjie Zhang, Feng Rui</strong>
 </p>
 
 ## 📝 Abstract
